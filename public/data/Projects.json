@@ -1,0 +1,45 @@
+[
+  {
+    "id": 1,
+    "name": "My Portfolio Website",
+    "image": "/assests_projects/PORTFOLIO.png",
+    "liveLink": "https://myportfolio.com",
+    "githubLink": "https://github.com/myportfolio"
+  },
+  {
+    "id": 2,
+    "name": "Weather",
+    "image": "/assests_projects/Weather.png",
+    "liveLink": "https://unique-taiyaki-3212b3.netlify.app/",
+    "githubLink": "https://github.com/HaniWasim/WeatherApp"
+  },
+    {
+    "id": 3,
+    "name": "Redline Club",
+    "image": "/assests_projects/RedlineClub.png",
+    "liveLink": "https://subtle-gumption-76c889.netlify.app/",
+    "githubLink": "https://github.com/HaniWasim/Redline-Club"
+  }
+,
+    {
+    "id": 4,
+    "name": "Chrono Royale",
+    "image": "/assests_projects/ChronoRoyale.png",
+    "liveLink": "https://sage-torte-e59157.netlify.app/",
+    "githubLink": "https://github.com/HaniWasim/CHRONO-ROYALE"
+  },
+    {
+    "id": 5,
+    "name": "Ezuca",
+    "image": "/assests_projects/ezuca.png",
+    "liveLink": "https://fancy-souffle-fb57cd.netlify.app/",
+    "githubLink": "https://github.com/HaniWasim/spark-ezuca"
+  },
+   {
+    "id": 6,
+    "name": "Pokemon",
+    "image": "/assests_projects/pokemon.png",
+    "liveLink": "https://pokimon-website-clone.netlify.app/",
+    "githubLink": "https://github.com/HaniWasim/pokemon-website"
+  }
+]
