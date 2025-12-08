@@ -1,37 +1,8 @@
-/* @import url("https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&family=Outfit:wght@100..900&display=swap");
 
-*{
-    margin: 0;padding: 0;
-}
-.about_text {
-  margin-left: 30%;
-  max-width: 600px;
-  margin-top: 20px;
-  font-size: 30px;
-    color: rgb(231, 169, 10);
-
-  font-family: "Outfit", sans-serif;
-}
-.About{
-    background-color: rgba(67, 67, 67, 0.779);
-    border-bottom: 5px solid rgba(95, 93, 93, 0.779);
-    border-top: 5px solid rgba(95, 93, 93, 0.779);
-
-    
-}
-.Abt_txt{
-    color: rgb(169, 122, 3);
-    margin-top: 10px;
-    font-size: 17px;font-family: "Outfit", sans-serif;
-    line-height: 2;
-    font-weight: 700;
-    margin: 10px 10px;
-} */
 @import url("https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&family=Outfit:wght@100..900&display=swap");
 
 @import url("https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&family=Outfit:wght@100..900&family=Stack+Sans+Notch:wght@200..700&display=swap");
 
-/* @import url("https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&family=Outfit:wght@100..900&family=Stack+Sans+Notch:wght@200..700&display=swap"); */
 
 @import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&family=Outfit:wght@100..900&family=Stack+Sans+Notch:wght@200..700&display=swap');
 * {
@@ -47,11 +18,9 @@ img {
   font-size: 50px;
   list-style: none;
   text-align: center;
-  /* font-family: "Outfit", sans-serif; */
   font-family: "Stack Sans Notch", sans-serif;
 }
 .abt_name > ul > li > span {
-  /* color: rgba(109, 0, 0, 0.804); */
   color: rgba(214, 10, 10, 0.804);
 
 }
@@ -68,4 +37,38 @@ img {
   /* font-family: "Outfit", sans-serif; */
   margin-top: 60px;
   font-size: 20px;
+}
+/* **----------------------Media Query -----------------** */
+@media (max-width: 839px) {
+img {
+  width: 300px;
+}
+
+.abt_name > ul > li{
+font-size: 30px;
+}
+.Abt_para{
+  font-size: 18px;
+  line-height: 1.2;
+  margin-top: 20px;
+}
+}
+@media(max-width:765px){
+  .abt_name>ul>li{
+font-size: 26px;
+  }
+  .Abt_para{
+    font-size: 14px;
+  }
+  img{
+    width: 250px;
+  }
+}
+@media(max-width:507px){
+.Flex_Abt{
+  flex-direction: column;
+  margin-bottom: 20px;
+  /* border: 2px solid red; */
+}
+
 }

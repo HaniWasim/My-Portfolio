@@ -10,7 +10,7 @@ function Projects() {
   }, []);
 
   return (
-    <div className="Background">
+    <div className="Background ProjectsMain">
       <h1 className="Grad_Heading">My Projects</h1>
       <div className="flexCont">
         {projects.map((project) => (
