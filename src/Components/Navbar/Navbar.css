@@ -57,11 +57,18 @@ nav ul li {
     padding-left: 90%;
     display: none;
 }
+.links:hover{
+  color: #b00404;
+}
+.links{
+  cursor: pointer;
+
+}
 /* **----------------------Media Query -----------------** */
 
 @media (max-width: 1000px) {
   .logo {
-    width: 140px;
+    width: 90px;
   }
   nav ul li {
     margin: 10px 15px;

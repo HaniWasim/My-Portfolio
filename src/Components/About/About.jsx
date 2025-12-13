@@ -45,12 +45,12 @@ function About() {
           </li>
         </ul>
         <div className="Abt_para">
-          I’m Hani Waseem, a university student currently doing my BE in
-          Computer Engineering. I’m passionate about technology, creativity, and
-          building meaningful projects. I enjoy learning new tools, exploring
-          ideas, and improving my skills every day. My goal is to grow as an
-          engineer and create work that truly represents me. This portfolio is a
-          glimpse of my journey and what I’m working towards
+          I’m Hani Waseem, currently doing my BE in Computer Engineeringfrom Sir Syed University (SSUET). I’m
+          passionate about technology, creativity, and building meaningful
+          projects. I enjoy learning new tools, exploring ideas, and improving
+          my skills every day. My goal is to grow as an engineer and create work
+          that truly represents me. This portfolio is a glimpse of my journey
+          and what I’m working towards
         </div>
       </div>
     </div>

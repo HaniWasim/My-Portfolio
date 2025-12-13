@@ -64,7 +64,7 @@ function Contact() {
       </div>
       <div className="Contact_col">
         <form onSubmit={onSubmit}>
-          <label>Your Nmae</label>
+          <label>Your Name</label>
           <input
             type="text"
             name="name"

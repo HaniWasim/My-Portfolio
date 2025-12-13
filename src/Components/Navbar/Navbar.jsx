@@ -20,14 +20,6 @@
 
 // export default Navbar
 
-
-
-
-
-
-
-
-
 import React, { useEffect, useState } from "react";
 import "./navbar.css";
 // import logo from "../../assets/logo.png";
